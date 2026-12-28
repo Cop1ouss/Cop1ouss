@@ -128,9 +128,9 @@ Most of these run in your browser. Click **Open** to use them, no install needed
 <img alt="Microsoft Intune" src="https://img.shields.io/badge/Intune-1e1e2e?style=for-the-badge&logo=microsoft&logoColor=cba6f7">
 
 **Studying now**<br>
-<img alt="Microsoft Azure" src="https://img.shields.io/badge/Azure%20Security-1e1e2e?style=for-the-badge&logo=microsoftazure&logoColor=89b4fa">
-<img alt="Cisco" src="https://img.shields.io/badge/CCNA%20200--301-1e1e2e?style=for-the-badge&logo=cisco&logoColor=89dceb">
-<img alt="Red Hat" src="https://img.shields.io/badge/RHCSA%20track-1e1e2e?style=for-the-badge&logo=redhat&logoColor=f38ba8">
+<img alt="SC-900" src="https://img.shields.io/badge/SC--900-1e1e2e?style=for-the-badge&logo=microsoftazure&logoColor=89b4fa">
+<img alt="Microsoft Entra ID" src="https://img.shields.io/badge/Microsoft%20Entra%20ID-1e1e2e?style=for-the-badge&logo=microsoftazure&logoColor=89dceb">
+<img alt="SC-300" src="https://img.shields.io/badge/SC--300-1e1e2e?style=for-the-badge&logo=microsoftazure&logoColor=f38ba8">
 
 ## Roadmap
 
@@ -146,9 +146,9 @@ Most of these run in your browser. Click **Open** to use them, no install needed
 
 | Track | Path | Status |
 | --- | --- | --- |
-| Azure security | AZ-900 → SC-900 → AZ-104 → SC-500 | ![in progress](https://img.shields.io/badge/AZ--900-in%20progress-cba6f7?style=flat-square&labelColor=1e1e2e) |
-| Networking | CCNA 200-301 | ![in progress](https://img.shields.io/badge/CCNA-in%20progress-cba6f7?style=flat-square&labelColor=1e1e2e) |
-| Linux | 9-week hands-on bootcamp → RHCSA | ![in progress](https://img.shields.io/badge/week-1%20of%209-cba6f7?style=flat-square&labelColor=1e1e2e) |
+| Identity & Access (IAM-101) | SC-900 (exam Feb 5, 2027) → Microsoft Entra ID hands-on lab → SC-300 (by May 7, 2027) | ![in progress](https://img.shields.io/badge/SC--900-in%20progress-cba6f7?style=flat-square&labelColor=1e1e2e) |
+| Parked until May 2027 | CCNA · Security+ | ![parked](https://img.shields.io/badge/parked-until%20May%202027-6c7086?style=flat-square&labelColor=1e1e2e) |
+| Parked until May 2027 | RHCSA | ![parked](https://img.shields.io/badge/parked-until%20May%202027-6c7086?style=flat-square&labelColor=1e1e2e) |
 | Done | TestOut PC Pro, Security Pro, Linux Pro, Hybrid Server Pro: Core | ![done](https://img.shields.io/badge/certified-4-a6e3a1?style=flat-square&labelColor=1e1e2e) |
 
 </details>
