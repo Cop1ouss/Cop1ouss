@@ -1,3 +1,11 @@
+<div align="center">
+<h1>Dajoni Gomez</h1>
+<h2>IT Support @ Lehman College (CUNY) · Identity & Access (Entra ID, M365)</h2>
+<p>SC-900 in progress (exam Feb 5, 2027) → Entra ID lab → SC-300 (May 7, 2027) · Building systems, not plans.</p>
+<p><sub>Based in New Windsor, NY · Lehman College (CUNY)</sub></p>
+<p><a href="mailto:dajonigomez@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/dajoni-gomez-037b49213">LinkedIn</a> · <a href="https://cop1ouss.github.io/Cop1ouss/">Website</a></p>
+</div>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-mocha.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-latte.svg">
@@ -8,8 +16,8 @@
   <a href="https://github.com/Cop1ouss/Cop1ouss/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/Cop1ouss/Cop1ouss/ci.yml?style=flat-square&label=CI&labelColor=1e1e2e&color=a6e3a1"></a>
   <a href="SECURITY.md"><img alt="Security policy" src="https://img.shields.io/badge/security-policy-f38ba8?style=flat-square&labelColor=1e1e2e"></a>
   <img alt="Role" src="https://img.shields.io/badge/IT%20Support-Lehman%20College%20(CUNY)-8839ef?style=flat-square&labelColor=1e1e2e">
-  <img alt="Location" src="https://img.shields.io/badge/based%20in-Bronx%2C%20NY-89b4fa?style=flat-square&labelColor=1e1e2e">
-  <img alt="Focus" src="https://img.shields.io/badge/focus-Linux%20·%20Networking%20·%20Azure%20Security-a6e3a1?style=flat-square&labelColor=1e1e2e">
+  <img alt="Location" src="https://img.shields.io/badge/based%20in-New%20Windsor%2C%20NY-89b4fa?style=flat-square&labelColor=1e1e2e">
+  <img alt="Focus" src="https://img.shields.io/badge/focus-Identity%20%26%20Access%20%C2%B7%20Entra%20ID%20%C2%B7%20M365-a6e3a1?style=flat-square&labelColor=1e1e2e">
 </p>
 
 ## About me
